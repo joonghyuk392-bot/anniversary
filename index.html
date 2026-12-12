@@ -1,0 +1,217 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#080d20">
+<title>شوهرِ گربه و گربه | سالگرد ما</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Vazirmatn:wght@300;400;500;600;700;800&display=swap');
+:root{--bg:#070b18;--navy:#0d1730;--gold:#e5c477;--gold2:#b88c3d;--cream:#f6edda;--muted:#a9b0c2;--line:rgba(229,196,119,.2)}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:radial-gradient(ellipse at 50% -10%,#1b2b50 0,#0a1023 40%,#050812 100%);color:var(--cream);font-family:'Vazirmatn',Tahoma,sans-serif;line-height:1.9;overflow-x:hidden}
+#stars{position:fixed;inset:0;pointer-events:none;z-index:0;opacity:.7}.wrap{position:relative;z-index:1}.container{width:min(1080px,92%);margin:auto}
+header{min-height:100vh;display:grid;place-items:center;text-align:center;padding:80px 18px;position:relative}
+.moon{width:94px;height:94px;border-radius:50%;background:#f7e7b6;box-shadow:0 0 30px #f4d98a,0 0 90px #cba85c66;margin:0 auto 30px;position:relative}
+.moon:after{content:"";position:absolute;width:86px;height:86px;border-radius:50%;background:#17213a;top:-10px;right:-16px}
+.eyebrow{color:var(--gold);letter-spacing:3px;font-size:.85rem}.hero-title{font-size:clamp(2.4rem,7vw,5rem);line-height:1.3;margin:10px 0;color:#fff4d8;font-weight:600}.hero-sub{color:#c4c9d5;max-width:620px;margin:12px auto 28px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:12px 24px;border:1px solid var(--gold2);border-radius:999px;color:#160f05;background:linear-gradient(135deg,#f1d99a,#c49b4e);font:600 1rem inherit;text-decoration:none;cursor:pointer;transition:.25s}.btn:hover{transform:translateY(-3px);box-shadow:0 8px 30px #d5b66b33}.btn.ghost{background:transparent;color:var(--gold);border-color:var(--line)}
+.scroll{position:absolute;bottom:28px;color:#aab1c1;font-size:.8rem}
+nav{position:sticky;top:0;z-index:5;background:#080d20d9;backdrop-filter:blur(16px);border-bottom:1px solid var(--line)}
+.nav-inner{display:flex;gap:20px;align-items:center;justify-content:center;flex-wrap:wrap;padding:12px 0}.nav-inner a{color:#d8d5ca;text-decoration:none;font-size:.9rem}.nav-inner a:hover{color:var(--gold)}
+section{padding:82px 0;scroll-margin-top:65px}.section-head{text-align:center;margin-bottom:34px}.kicker{color:var(--gold);font-size:.82rem;letter-spacing:2px}.section-head h2{font-size:clamp(1.7rem,4vw,2.6rem);margin:5px 0 8px}.section-head p{color:var(--muted);margin:0}
+.panel{background:linear-gradient(145deg,#111c36d9,#0b1227e8);border:1px solid var(--line);border-radius:24px;padding:clamp(20px,4vw,38px);box-shadow:0 20px 70px #0004}
+.counter-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin:24px 0}.counter{background:#080f22;border:1px solid #d5b66b30;border-radius:18px;padding:18px 8px;text-align:center}.counter strong{display:block;color:var(--gold);font-size:clamp(1.8rem,5vw,3rem);font-weight:600;line-height:1.3}.counter span{color:#aeb6c7;font-size:.85rem}
+.small-note{font-size:.82rem;color:#929db2}.edit-row{display:flex;gap:10px;flex-wrap:wrap;justify-content:center;margin-top:16px}.edit-row input{min-width:220px}
+input,textarea{width:100%;background:#070d1d;color:var(--cream);border:1px solid #d5b66b55;border-radius:12px;padding:12px;font:inherit;outline:none}input:focus,textarea:focus{border-color:var(--gold)}label{display:block;color:#d9c99f;font-size:.9rem;margin:10px 0 5px}
+.gallery{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.memory{border:1px solid var(--line);border-radius:18px;background:linear-gradient(145deg,#111c36d9,#0b1227e8);padding:22px}.memory .caption b{color:var(--gold);display:block;margin-bottom:8px}.memory .caption span{color:var(--muted);font-size:.92rem}
+.letter{max-width:760px;margin:auto;position:relative}.letter-top{text-align:center;color:var(--gold);font-size:2rem}.letter-content{white-space:pre-line;color:#e8dfcb;font-size:1.03rem}.hidden{display:none!important}
+.envelope{width:min(330px,90%);height:190px;margin:24px auto;position:relative;background:linear-gradient(145deg,#c7a45d,#8c672d);border-radius:8px;cursor:pointer;box-shadow:0 15px 40px #0005;display:grid;place-items:center;color:#241a0c;font-size:2.4rem}.envelope:before{content:"";position:absolute;inset:0;background:linear-gradient(35deg,transparent 49%,#e0c27e 50%) left/50% 100% no-repeat,linear-gradient(-35deg,transparent 49%,#d1b16e 50%) right/50% 100% no-repeat;opacity:.8}.envelope span{z-index:1}
+.player{display:flex;align-items:center;gap:16px;flex-wrap:wrap;justify-content:center}.disc{width:86px;height:86px;border-radius:50%;background:repeating-radial-gradient(circle,#111 0 4px,#222 5px 7px);border:5px solid #b99048;display:grid;place-items:center}.disc:after{content:"";width:15px;height:15px;border-radius:50%;background:#e5c477}
+.quiz{max-width:760px;margin:auto}.quiz-q{font-size:1.05rem;color:#fff0c8;margin:8px 0 12px}.question-block{padding:18px 0;border-bottom:1px solid var(--line)}.question-block:last-of-type{border-bottom:0}.feedback{color:var(--gold);min-height:30px}
+.surprise{font-size:1.2rem;text-align:center;color:#f5e8c8}.future{max-width:700px;margin:auto}
+footer{text-align:center;padding:35px 15px 55px;color:#8791a8;border-top:1px solid var(--line);font-size:.85rem}
+@media(max-width:700px){.gallery{grid-template-columns:1fr 1fr}.counter-grid{grid-template-columns:repeat(2,1fr)}.nav-inner{gap:12px}.nav-inner a{font-size:.8rem}}
+@media(max-width:430px){.gallery{grid-template-columns:1fr}.answers{grid-template-columns:1fr}.nav-inner{justify-content:flex-start;overflow:auto;flex-wrap:nowrap;padding-inline:4%}.nav-inner a{white-space:nowrap}}
+</style>
+</head>
+<body>
+<canvas id="stars"></canvas>
+<div class="wrap">
+<header id="home">
+  <div>
+    <div class="moon"></div>
+    <div class="eyebrow">یک داستان، دو نفر، بی‌شمار لحظه</div>
+    <h1 class="hero-title"><span id="nameA">شوهرِ گربه</span> و <span id="nameB">گربه</span><br>زیر یک آسمان</h1>
+    <p class="hero-sub">بعضی فاصله‌ها فقط روی نقشه‌اند؛ تو از دور هم نزدیک‌ترین آدم دنیای منی.</p>
+    <a class="btn" href="#counter">ورود به جهان کوچک ما ✦</a>
+  </div>
+  <div class="scroll">↓ کمی پایین‌تر، خاطرات منتظرند</div>
+</header>
+<nav><div class="container nav-inner">
+<a href="#counter">روزهای ما</a><a href="#memories">خاطرات</a><a href="#letter">نامه</a><a href="#music">موسیقی</a><a href="#quiz">بازی</a><a href="#surprise">سورپرایز</a><a href="#future">آینده</a>
+</div></nav>
+
+<main class="container">
+<section id="counter">
+ <div class="section-head"><div class="kicker">OUR TIME</div><h2>از وقتی قصه‌مان شروع شد</h2><p>هر روز، یک صفحه‌ی تازه از داستان ماست.</p></div>
+ <div class="panel" style="text-align:center">
+  <div class="small-note">مدت زمانی که کنار هم بوده‌ایم</div>
+  <div class="counter-grid">
+   <div class="counter"><strong id="days">—</strong><span>روز</span></div>
+   <div class="counter"><strong id="hours">—</strong><span>ساعت</span></div>
+   <div class="counter"><strong id="minutes">—</strong><span>دقیقه</span></div>
+   <div class="counter"><strong id="seconds">—</strong><span>ثانیه</span></div>
+  </div>
+  <div class="small-note" id="startLabel">تاریخ شروع را در تنظیمات وارد کن.</div>
+  <div class="small-note">از ۲۳ آذر ۱۴۰۳، ساعت ۰۰:۰۳ به وقت ایران</div>
+ </div>
+</section>
+
+<section id="memories">
+ <div class="section-head"><div class="kicker">OUR MEMORIES</div><h2>تکه‌هایی از دنیای دونفره‌مان</h2><p>عکس‌ها و لحظه‌هایی که دلمان نمی‌خواهد فراموش شوند.</p></div>
+ <div class="gallery">
+  <article class="memory"><div class="caption"><b>موش و پاپیون</b><span>وقتی گفتی می‌خواهی با من وارد رابطه شوی، آن‌قدر شوکه شده بودم که برای اینکه مطمئن شوم جدی می‌گویی، ازت خواستم استیکر موش و پاپیون را بفرستی. فرستادی؛ و من آن موقع هنوز نمی‌دانستم قرار است چقدر بیشتر عاشقت شوم.</span></div></article>
+  <article class="memory"><div class="caption"><b>کم‌کم تمام زندگی‌ام شدی</b><span>خیلی نگذشت تا بفهمم نفسم به تو بند است. وقتی دیگر فقط دوستم نبودی و تمام زندگی‌ام شده بودی، کم‌کم یاد گرفتم چطور قدر بودنت را بدانم. تو هم در این راه کمکم کردی و برای کنار آمدن با خودم صبورانه تحملم کردی.</span></div></article>
+  <article class="memory"><div class="caption"><b>کسی که منتظرم ماند</b><span>وقت‌هایی که حالم خوب نبود و چند روز بی‌خبر می‌رفتم، تو منتظرم می‌ماندی. باورش برایم سخت بود؛ چون هیچ‌کس مثل تو این‌قدر برایم ارزش قائل نشده بود که منتظرم بماند. همین، عاشق‌ترم کرد.</span></div></article>
+ </div>
+</section>
+
+<section id="letter">
+ <div class="section-head"><div class="kicker">A LETTER FOR YOU</div><h2>چیزی که می‌خواستم به تو بگویم</h2><p>یک نامه کوچک، برای آدمی که جای بزرگی در زندگی‌ام دارد.</p></div>
+ <div class="panel letter">
+  <div class="letter-top">✧</div>
+  <div class="envelope" id="envelope" role="button" tabindex="0" aria-label="باز کردن نامه"><span>✉</span></div>
+  <div id="letterContent" class="letter-content hidden">گربه‌ی من،
+
+هنوز یادم هست وقتی گفتی می‌خواهی با من باشی، چقدر شوکه شده بودم. آن‌قدر که برای باور کردن حرفت ازت خواستم استیکر موش و پاپیون را بفرستی؛ و تو فرستادی. آن موقع حتی تصور نمی‌کردم آن جواب کوچک قرار است شروع چه چیز بزرگی برای من باشد.
+
+خیلی زود فهمیدم بودنت برایم فقط یک اتفاق قشنگ نیست. کم‌کم شدی بخشی از تمام روزها و فکرهایم؛ کسی که کمکم کرد قدر دوست داشته شدن را بفهمم، حتی وقت‌هایی که خودم بلد نبودم با خودم کنار بیایم. تو صبور ماندی، حتی وقت‌هایی که من از خودم و دنیا فاصله می‌گرفتم و چند روز خبری از من نبود.
+
+شاید هنوز هم همیشه بلد نباشم درست نشان بدهم چقدر برایم مهمی، اما می‌خواهم بدانی منتظر ماندنت، درک کردنت و انتخاب کردنت برای من چیزهای کوچکی نیستند. تو به من نشان دادی دوست داشته شدن می‌تواند این‌قدر آرام، ماندگار و واقعی باشد.
+
+اگر دوباره به همان لحظه‌ی اول برگردم، با همه‌ی شوکه شدنم، باز هم آن استیکر موش و پاپیون را ازت می‌خواهم؛ چون حالا می‌دانم پشتش تمام این دوست داشتن ایستاده بود.
+
+سالگردمان مبارک، گربه.
+از طرف شوهرِ گربه‌ات</div>
+  <p class="small-note" style="text-align:center">این نامه از طرف شوهرِ گربه برای گربه نوشته شده.</p>
+ </div>
+</section>
+
+<section id="music">
+ <div class="section-head"><div class="kicker">OUR SOUNDTRACK</div><h2>آهنگِ ما</h2><p>برای لحظه‌هایی که یک آهنگ، جای هزار کلمه را می‌گیرد.</p></div>
+ <div class="panel player">
+  <div class="disc"></div><div style="text-align:center"><b style="color:var(--gold)">Circe — Zak Azoury</b><p class="small-note">برای پخش، فایل آهنگ را از دستگاه انتخاب کن.</p><input type="file" id="audioFile" accept="audio/*" style="max-width:260px"></div>
+  <audio id="audio" controls preload="none" style="width:min(100%,420px)"></audio>
+ </div>
+ <p class="small-note" style="text-align:center">نام آهنگ اینجاست؛ برای پخش آن باید فایل صوتی را از دستگاه انتخاب کنید.</p>
+</section>
+
+<section id="quiz">
+ <div class="section-head"><div class="kicker">JUST FOR US</div><h2>چقدر از دنیای هم خبر داریم؟</h2><p>این بار جواب درست و غلطی وجود ندارد؛ فقط می‌خواهم جواب‌های واقعی تو را بخوانم.</p></div>
+ <div class="panel quiz">
+  <p class="small-note">به هر هشت سؤال جواب بده. پاسخ‌ها در همین مرورگر می‌مانند و با دکمه‌ی پایین می‌توانی همه را در یک فایل ذخیره کنی و برای شوهرِ گربه بفرستی.</p>
+  <div id="openQuestions"></div>
+  <div class="edit-row"><button class="btn" id="saveAnswers">ذخیره پاسخ‌ها</button><button class="btn ghost" id="downloadAnswers">دانلود پاسخ‌ها برای فرستادن</button></div>
+  <p class="feedback" id="quizFeedback" aria-live="polite"></p>
+ </div>
+</section>
+
+<section id="surprise">
+ <div class="section-head"><div class="kicker">ONE LITTLE SECRET</div><h2>یک پیام برای تو</h2><p>این دکمه را بزن؛ شاید چیزی منتظر تو باشد.</p></div>
+ <div class="panel" style="text-align:center">
+  <button class="btn" id="surpriseBtn">باز کردن سورپرایز ✦</button>
+  <p class="surprise hidden" id="surpriseText">گربه، اگر آن روز استیکر موش و پاپیون را نمی‌فرستادی، شاید هیچ‌وقت نمی‌فهمیدم یک آدم می‌تواند این‌قدر آرام‌آرام و عمیق، همه‌ی دنیای آدم شود. ممنونم که ماندی؛ حتی وقت‌هایی که خودم بلد نبودم بمانم. من هنوز هم، و باز هم، تو را انتخاب می‌کنم.</p>
+ </div>
+</section>
+
+<section id="future">
+ <div class="section-head"><div class="kicker">TO OUR FUTURE</div><h2>نامه‌ای برای سال بعد</h2><p>چیزی بنویسید که قرار است در سالگرد بعدی دوباره بخوانید.</p></div>
+ <div class="panel future">
+  <label for="futureLetter">پیام ما برای آینده</label>
+  <textarea id="futureLetter" rows="5" placeholder="امیدوارم وقتی این نامه را می‌خوانیم..."></textarea>
+  <div class="edit-row"><button class="btn" id="saveFuture">ذخیره نامه روی همین دستگاه</button><button class="btn ghost" id="downloadFuture">دریافت نامه به‌صورت فایل متنی</button></div>
+  <p class="small-note">ذخیره روی همین دستگاه و مرورگر انجام می‌شود؛ برای نگهداری دائمی، فایل را هم دانلود کنید.</p>
+ </div>
+</section>
+</main>
+<footer>ساخته‌شده با عشق، زیر یک آسمان مشترک ✦<br><span id="footerNames">جهان کوچک ما</span></footer>
+</div>
+<script>
+// ===== تنظیمات شخصی‌سازی =====
+const CONFIG = {
+  nameA: "شوهرِ گربه",
+  nameB: "گربه",
+  // ۲۳ آذر ۱۴۰۳، ساعت ۰۰:۰۳ به وقت ایران
+  startDate: "2024-12-13T00:03:00+03:30",
+  questions: [
+    {category:"آشنایی و خاطرات", q:"وقتی شوهرِ گربه ازت خواست وارد رابطه بشین، ماجرای استیکر موش و پاپیون چی بود؟ از اون لحظه چی یادت مونده؟"},
+    {category:"آشنایی و خاطرات", q:"کدوم خاطره یا لحظه از شروع رابطه‌مون باعث شد بفهمی این رابطه برات جدی و خاص شده؟"},
+    {category:"اخلاق و سلیقه", q:"به نظرت چه ویژگی‌ای در شوهرِ گربه هست که شاید خودش کمتر متوجهش باشه، ولی تو دوستش داری؟"},
+    {category:"اخلاق و سلیقه", q:"وقتی حالت خوب نیست، دوست داری شوهرِ گربه چطور کنارت باشه و باهات رفتار کنه؟"},
+    {category:"شوخی‌ها و لحظه‌های بامزه", q:"کدوم شوخی، تکیه‌کلام یا اتفاق مسخره‌ی دونفره‌مون هر بار یادت میاد لبخند می‌زنی؟"},
+    {category:"شوخی‌ها و لحظه‌های بامزه", q:"اگه رابطه‌مون یک میم یا استیکر بود، چی می‌شد؟ چرا؟"},
+    {category:"آینده و آرزوها", q:"اگه یک روز فرصت داشتیم بدون محدودیت کنار هم باشیم، دوست داشتی اون روز رو چطور بگذرونیم؟"},
+    {category:"آینده و آرزوها", q:"دوست داری سالگرد بعدی‌مون چه چیزی در زندگی‌مون تغییر کرده باشه و چه چیزی مثل الان باقی مونده باشه؟"}
+  ]
+};
+document.getElementById("nameA").textContent=CONFIG.nameA;
+document.getElementById("nameB").textContent=CONFIG.nameB;
+document.getElementById("footerNames").textContent=CONFIG.nameA+" و "+CONFIG.nameB;
+
+// Stars background
+const canvas=document.getElementById('stars'),ctx=canvas.getContext('2d');let stars=[];
+function resize(){canvas.width=innerWidth*devicePixelRatio;canvas.height=innerHeight*devicePixelRatio;ctx.setTransform(devicePixelRatio,0,0,devicePixelRatio,0,0);stars=Array.from({length:Math.min(180,Math.floor(innerWidth/5))},()=>({x:Math.random()*innerWidth,y:Math.random()*innerHeight,r:Math.random()*1.5+.25,a:Math.random(),s:Math.random()*.012+.003}));}
+function draw(){ctx.clearRect(0,0,innerWidth,innerHeight);for(const p of stars){p.a+=p.s;if(p.a>1||p.a<.15)p.s*=-1;ctx.globalAlpha=p.a;ctx.fillStyle='#f6dfaa';ctx.beginPath();ctx.arc(p.x,p.y,p.r,0,Math.PI*2);ctx.fill()}ctx.globalAlpha=1;requestAnimationFrame(draw)}
+addEventListener('resize',resize);resize();draw();
+
+// Counter — date is stored as a fixed Tehran-time instant
+const start=CONFIG.startDate;
+function updateCounter(){
+ const diff=Date.now()-new Date(start).getTime();
+ if(!Number.isFinite(diff)||diff<0)return;
+ const d=Math.floor(diff/86400000),h=Math.floor(diff/3600000)%24,m=Math.floor(diff/60000)%60,s=Math.floor(diff/1000)%60;
+ document.getElementById('days').textContent=d.toLocaleString('fa-IR');
+ document.getElementById('hours').textContent=h.toLocaleString('fa-IR');
+ document.getElementById('minutes').textContent=m.toLocaleString('fa-IR');
+ document.getElementById('seconds').textContent=s.toLocaleString('fa-IR');
+ document.getElementById('startLabel').textContent='شروع داستان: ۲۳ آذر ۱۴۰۳، ساعت ۰۰:۰۳ به وقت ایران';
+}
+updateCounter();setInterval(updateCounter,1000);
+
+// Envelope
+function openLetter(){document.getElementById('letterContent').classList.toggle('hidden');document.getElementById('envelope').classList.toggle('hidden')}
+document.getElementById('envelope').addEventListener('click',openLetter);
+document.getElementById('envelope').addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();openLetter()}});
+
+// Music
+document.getElementById('audioFile').addEventListener('change',e=>{const f=e.target.files[0];if(f){const a=document.getElementById('audio');a.src=URL.createObjectURL(f);a.play().catch(()=>{});}});
+
+// Open-answer quiz: answers stay in this browser until exported and shared
+const answerKey='catAnniversaryAnswers';
+const questionWrap=document.getElementById('openQuestions');
+const savedAnswers=JSON.parse(localStorage.getItem(answerKey)||'{}');
+CONFIG.questions.forEach((item,i)=>{
+ const block=document.createElement('div');block.className='question-block';
+ const label=document.createElement('label');label.htmlFor='answer'+i;label.textContent=(i+1)+'. '+item.category;
+ const prompt=document.createElement('div');prompt.className='quiz-q';prompt.textContent=item.q;
+ const area=document.createElement('textarea');area.id='answer'+i;area.rows=3;area.placeholder='جوابت رو اینجا بنویس...';area.value=savedAnswers[i]||'';
+ block.append(label,prompt,area);questionWrap.appendChild(block);
+});
+function collectAnswers(){const result={};CONFIG.questions.forEach((q,i)=>result[i]={category:q.category,question:q.q,answer:document.getElementById('answer'+i).value.trim()});return result;}
+document.getElementById('saveAnswers').onclick=()=>{localStorage.setItem(answerKey,JSON.stringify(collectAnswers()));document.getElementById('quizFeedback').textContent='پاسخ‌ها روی همین دستگاه ذخیره شدند.';};
+document.getElementById('downloadAnswers').onclick=()=>{
+ const answers=collectAnswers();
+ const lines=['پاسخ‌های گربه به سؤال‌های سالگرد','',...Object.values(answers).flatMap((a,i)=>[`${i+1}. ${a.category}`,a.question,a.answer||'بدون پاسخ',''])];
+ const blob=new Blob([lines.join('\n')],{type:'text/plain;charset=utf-8'});const url=URL.createObjectURL(blob);const a=document.createElement('a');a.href=url;a.download='javab-haye-gorbe.txt';a.click();URL.revokeObjectURL(url);
+ document.getElementById('quizFeedback').textContent='فایل پاسخ‌ها دانلود شد؛ آن را برای شوهرِ گربه بفرست.';
+};
+
+// Surprise
+document.getElementById('surpriseBtn').onclick=()=>{document.getElementById('surpriseText').classList.remove('hidden');document.getElementById('surpriseBtn').textContent='سورپرایز باز شد ✦'};
+
+// Future letter
+const future=document.getElementById('futureLetter');future.value=localStorage.getItem('futureLetter')||'';
+document.getElementById('saveFuture').onclick=()=>{localStorage.setItem('futureLetter',future.value);alert('نامه روی این دستگاه ذخیره شد.')};
+document.getElementById('downloadFuture').onclick=()=>{const blob=new Blob([future.value],{type:'text/plain;charset=utf-8'});const a=document.createElement('a');a.href=URL.createObjectURL(blob);a.download='letter-to-our-future.txt';a.click();URL.revokeObjectURL(a.href)};
+</script>
+</body></html>
